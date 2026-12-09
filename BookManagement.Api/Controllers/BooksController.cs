@@ -4,11 +4,11 @@ namespace BookManagement.Api.Controllers;
 
 [ApiController]
 [Route("[controller]")]
-public class BookController : ControllerBase
+public class BooksController : ControllerBase
 {
-    private readonly ILogger<BookController> _logger;
+    private readonly ILogger<BooksController> _logger;
 
-    public BookController(ILogger<BookController> logger)
+    public BooksController(ILogger<BooksController> logger)
     {
         _logger = logger;
     }
