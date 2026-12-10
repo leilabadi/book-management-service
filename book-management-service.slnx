@@ -1,3 +1,5 @@
 <Solution>
+  <Project Path="BookManagement.Api.IntegrationTests/BookManagement.Api.IntegrationTests.csproj" Id="8da5d3b4-b69f-4adc-978c-1c961b97e094" />
+  <Project Path="BookManagement.Api.Tests/BookManagement.Api.Tests.csproj" Id="838b782e-6482-4f6a-934b-c5c2d82828b7" />
   <Project Path="BookManagement.Api/BookManagement.Api.csproj" />
 </Solution>
